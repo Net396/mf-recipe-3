@@ -1,4 +1,8 @@
-"""Entry: a 3-ingredient recipe that tastes expensive, in one line."""
+"""Entry: a 3-ingredient recipe that tastes expensive, in one line.
+
+Revision: named the pan trick (crisping sage in the same brown butter)
+so the line reads cookable, not just appetising.
+"""
 import os
 
 TEXT = (
